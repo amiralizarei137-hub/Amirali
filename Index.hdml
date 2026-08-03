@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amiralix Mastery</title>
+
+<style>
+body{
+margin:0;
+font-family:tahoma;
+background:linear-gradient(135deg,#0f0f0f,#1f1f1f);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+width:340px;
+background:#181818;
+border-radius:20px;
+padding:30px;
+text-align:center;
+box-shadow:0 0 30px rgba(255,0,80,.3);
+}
+
+.avatar{
+width:120px;
+height:120px;
+border-radius:50%;
+background:#333;
+margin:auto;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:45px;
+}
+
+h1{
+margin:20px 0 10px;
+color:#ff2d55;
+}
+
+p{
+color:#ccc;
+margin-bottom:25px;
+}
+
+a{
+display:block;
+text-decoration:none;
+background:#ff2d55;
+color:white;
+padding:15px;
+margin:12px 0;
+border-radius:12px;
+font-size:18px;
+transition:.3s;
+}
+
+a:hover{
+background:#ff5c7d;
+transform:scale(1.03);
+}
+
+.footer{
+margin-top:20px;
+font-size:13px;
+color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="avatar">🎮</div>
+
+<h1>@amiralixmastery</h1>
+
+<p>
+به دنیای آموزش، خلاقیت و محتوای دیجیتال خوش اومدی.
+</p>
+
+<a href="https://instagram.com/amiralixmastery" target="_blank">
+📸 اینستاگرام
+</a>
+
+<a href="#">
+🎥 نمونه‌کارها
+</a>
+
+<a href="#">
+💬 تماس با من
+</a>
+
+<div class="footer">
+© 2026 Amiralix Mastery
+</div>
+
+</div>
+
+</body>
+</html>
